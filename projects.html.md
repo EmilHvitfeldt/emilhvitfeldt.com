@@ -13,12 +13,25 @@ listing:
         - R Packages
       category-descriptions:
         R Packages: "R packages I have authored or contributed to."
+  - id: python-packages
+    contents: project
+    sort: "date desc"
+    template: projects-gallery.ejs
+    include:
+      categories: "Python Packages"
+    template-params:
+      category-order:
+        - Python Packages
+      category-descriptions:
+        Python Packages: "Python packages I have authored or contributed to."
   - id: rest
     contents: project
     sort: "date desc"
     template: projects-gallery.ejs
     exclude:
-      categories: "R Packages"
+      categories:
+        - "R Packages"
+        - "Python Packages"
     template-params:
       category-order:
         - Books
@@ -30,6 +43,9 @@ listing:
 ---
 
 ::: {#packages}
+:::
+
+::: {#python-packages}
 :::
 
 <div class="projects-listing"><h2>Quarto Extensions</h2></div>

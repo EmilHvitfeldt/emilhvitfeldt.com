@@ -23,14 +23,16 @@ const orderedCategories = templateParams['category-order']
 <% if (desc) { %>
 <p><%- desc %></p>
 <% } %>
-<% if (category === 'R Packages') { %>
+<% if (category === 'R Packages' || category === 'Python Packages') { %>
 <div class="package-list">
 <% for (const item of items) { %>
 <% if (item.categories && item.categories.includes(category)) { %>
 <div class="package-item" <%= metadataAttrs(item) %>>
+<% if (item.image) { %>
 <a href="<%- item.path %>" class="package-image">
 <img src="<%- item.image %>" alt="<%= item.title %>" width="866" height="1000">
 </a>
+<% } %>
 <div class="package-content">
 <p><span class="package-title"><%= item.title %></span>, <%- lcFirst(item.description) %></p>
 </div>
