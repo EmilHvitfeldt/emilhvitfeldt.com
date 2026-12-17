@@ -5,10 +5,11 @@ description: |
   Making the case for editable, code-generated slides with Quarto over LaTeX and drag-and-drop slideware
 slides: https://emilhvitfeldt.github.io/talk-quarto-editable/#/section
 github: https://github.com/EmilHvitfeldt/talk-quarto-editable
+video: https://www.youtube.com/watch?v=eOrS_Krc0iU
 toggle:
   slides: true
   github: true
-  video: false
+  video: true
 categories:
   - talk
 image: "featured.webp"
