@@ -1,6 +1,8 @@
 ---
 title: I Did Advent of Code and This is What I Learned
 date: "2022-06-09"
+country: United States
+remote: true
 description: |
   This talk will pull back the curtain on a collective journey of learning, doing Advent of Code using R.
 slides: https://emilhvitfeldt.github.io/talk-aoc/

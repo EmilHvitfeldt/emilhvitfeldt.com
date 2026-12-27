@@ -1,6 +1,7 @@
 ---
 title: Working with tidymodels
 date: "2019-01-29"
+country: United States
 description: |
   This talk will go through how to use tidymodels to do modeling in a tidy fashion.
 slides: https://ocrug-tidymodels-2019.netlify.app/

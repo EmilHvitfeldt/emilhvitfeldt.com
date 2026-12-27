@@ -1,6 +1,8 @@
 ---
 title: Predictive modeling with text using tidy data principles
 date: "2020-07-07"
+country: United States
+remote: true
 description: |
   This tutorial is geared toward an R user with intermediate familiarity with R, RStudio, the basics of regression and classification modeling, and tidyverse packages such as dplyr and ggplot2.
 slides: https://emilhvitfeldt.github.io/useR2020-text-modeling-tutorial/

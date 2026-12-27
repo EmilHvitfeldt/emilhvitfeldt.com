@@ -1,6 +1,7 @@
 ---
 title: Stop Horsing Around - Ship the Query!
 date: "2025-10-16"
+country: United States
 description: |
   Progress so far in orbital, using orbital to run predictions in the data base
 slides: https://emilhvitfeldt.github.io/talk-orbital-socalrug/

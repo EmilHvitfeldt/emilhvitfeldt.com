@@ -1,0 +1,7 @@
+<ul id="talks-data" hidden>
+<% for (const item of items) { %>
+<% if (item.country != undefined) { %>
+<li data-country="<%= item.country %>" data-remote="<%= item.remote ? 'true' : 'false' %>"></li>
+<% } %>
+<% } %>
+</ul>

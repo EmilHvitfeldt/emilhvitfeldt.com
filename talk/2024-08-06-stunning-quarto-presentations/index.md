@@ -1,6 +1,7 @@
 ---
 title: Creating Stunning Presentations with Quarto
 date: "2024-08-06"
+country: United States
 description: |
   Take your slides and give them some life
 slides: https://emilhvitfeldt.github.io/talk-jsm-stunning-presentations/

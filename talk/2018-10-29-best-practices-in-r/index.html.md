@@ -1,6 +1,7 @@
 ---
 title: Best Practices in R
 date: "2018-10-29"
+country: United States
 description: |
   This presentation will let you though a lot of different aspects of what you can do in R to make yourself happy, make sure that future you is happy, and avoid getting mad at past you.
 slides: https://happy-scientist-organized.netlify.app/

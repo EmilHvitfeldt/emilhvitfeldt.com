@@ -1,6 +1,8 @@
 ---
 title: Tidymodels - An Overview
 date: "2021-06-03"
+country: Denmark
+remote: true
 description: |
   This talk will walk through the landscape of packages and their individual place, helping you get a bird's eye view.
 slides: https://allborg-tidymodels-2021.netlify.app/

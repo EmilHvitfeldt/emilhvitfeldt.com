@@ -1,6 +1,7 @@
 ---
 title: Git & Github
 date: "2020-01-23"
+country: United States
 description: |
    This seminar goes into detail why and how to use git in collaborative research.
 slides: https://happyscientist-git-and-github.netlify.app/

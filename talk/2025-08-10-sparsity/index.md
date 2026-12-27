@@ -1,6 +1,7 @@
 ---
 title: sparsity support in tidymodels, faster and less memory hungry models
 date: "2025-08-10"
+country: United States
 description: |
   Showcasing better sparsity support in tidymodels
 slides: https://emilhvitfeldt.github.io/talk-user-sparsity/

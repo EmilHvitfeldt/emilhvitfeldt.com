@@ -1,6 +1,8 @@
 ---
 title: "themis: dealing with imbalanced data by using synthetic oversampling"
 date: "2020-07-09"
+country: United States
+remote: true
 description: |
   A walkthrough of the heart of the synthetic oversampling algorithms will be given in code and visualization along with talk about performance.
 slides: https://user-themis.netlify.app

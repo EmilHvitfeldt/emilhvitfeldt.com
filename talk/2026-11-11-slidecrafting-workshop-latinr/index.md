@@ -1,6 +1,7 @@
 ---
 title: Slidecrafting Workshop at LatinR 2026
 date: "2026-11-11"
+country: Colombia
 description: |
   A 3-hour in-person hands-on workshop on making beautiful slides with reveal.js and Quarto, given at LatinR 2026 in Medellín, Colombia
 slides: https://emilhvitfeldt.github.io/workshop-slidecrafting-latinr/

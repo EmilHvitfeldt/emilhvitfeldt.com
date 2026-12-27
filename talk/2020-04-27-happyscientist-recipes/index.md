@@ -1,6 +1,8 @@
 ---
 title: Reproducible preprocessing with recipes
 date: "2020-01-23"
+country: United States
+remote: true
 description: |
   Talk about using the recipes package to do preprocessing.
 slides: https://happyscientist-recipes.netlify.app/

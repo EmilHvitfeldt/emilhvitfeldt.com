@@ -1,6 +1,7 @@
 ---
 title: Similarity Measure in the Space of Color Palettes
 date: "2018-09-25"
+country: United States
 description: |
   Talk about designing a similarity measure to look at color palettes.
 slides: https://ocrug-color-talk.netlify.app/assets/player/keynotedhtmlplayer

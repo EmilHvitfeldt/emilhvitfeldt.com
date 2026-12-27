@@ -1,6 +1,8 @@
 ---
 title: Creating and Styling PPTX Slides with {rmarkdown}
 date: "2021-08-27"
+country: United States
+remote: true
 description: |
   This talk shows how we can use the pptxtemplates package to automatically style powerpoints.
 slides: https://rmedicine2021-pptxtemplate.netlify.app/

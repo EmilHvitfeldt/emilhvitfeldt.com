@@ -1,6 +1,8 @@
 ---
 title: Improvements in text preprocessing using textrecipes
 date: "2022-06-23"
+country: United States
+remote: true
 description: |
   This talk gives a brief overview of the basic functionality of the textrecipes package and a look at exciting recent additions.
 slides: https://emilhvitfeldt.github.io/talk-useR2022-textrecipes/

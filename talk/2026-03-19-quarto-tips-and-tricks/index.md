@@ -1,6 +1,7 @@
 ---
 title: Quarto - A grab bag of tips, tricks, and features
 date: "2026-03-19"
+country: United States
 description: |
   A broad overview of new features and tools for quarto
 slides: https://emilhvitfeldt.github.io/talk-socalrug-quarto-news/

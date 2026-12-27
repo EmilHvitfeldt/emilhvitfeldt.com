@@ -1,6 +1,7 @@
 ---
 title: Having a purrr-tastic time
 date: "2023-02-21"
+country: United States
 description: |
   This was a small talk about purrr in general and some of the new things that was included in the 1.0.0 release.
 slides: https://emilhvitfeldt.github.io/talk-purrr-ocrug-2023/

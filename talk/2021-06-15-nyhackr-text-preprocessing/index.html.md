@@ -1,6 +1,8 @@
 ---
 title: Text Preprocessing in R
 date: "2021-06-15"
+country: United States
+remote: true
 description: |
   This talk will focus on the {textrecipes} package and its recent advancements in the realm of text preprocessing.
 slides: https://nyhackr-text-preprocessing-2021.netlify.app/

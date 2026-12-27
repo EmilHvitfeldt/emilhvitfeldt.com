@@ -1,6 +1,7 @@
 ---
 title: Building software that matters
 date: "2026-11-12"
+country: Colombia
 description: |
   Keynote at LatinR 2026 in Medellín, Colombia
 slides: https://emilhvitfeldt.github.io/talk-latinr-keynote/

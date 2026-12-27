@@ -1,6 +1,7 @@
 ---
 title: Styling and Templating Quarto Documents
 date: "2023-09-19"
+country: United States
 description: |
   worried about styling taking too much time? In 20 minutes you won’t anymore!
 slides: https://emilhvitfeldt.github.io/talk-quarto-theming-positconf/

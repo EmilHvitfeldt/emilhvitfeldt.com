@@ -1,6 +1,7 @@
 ---
 title: Debugging and Profiling in R
 date: "2019-02-19"
+country: United States
 description: |
   This seminar will cover strategies and techniques for performing debugging and code profiling in R.
 slides: https://happyscientist-debugging-and-profiling.netlify.app/

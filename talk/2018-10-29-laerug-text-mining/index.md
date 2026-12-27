@@ -1,6 +1,7 @@
 ---
 title: Text Analysis in R
 date: "2018-10-29"
+country: United States
 description: |
   I’ll talk you through a structured way to do exploratory data analysis(also called text mining) using tidytext to gain insight into the plain unstructured text.
 slides: https://laerug-text-mining-2018.netlify.app/

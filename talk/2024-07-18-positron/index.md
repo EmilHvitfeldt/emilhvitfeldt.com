@@ -1,6 +1,7 @@
 ---
 title: "Positron: A new IDE for Data Science"
 date: "2024-07-18"
+country: United States
 description: |
   Small early demo of new beta Positron IDE
 slides: https://emilhvitfeldt.github.io/talk-socal-positron/

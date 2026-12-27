@@ -1,6 +1,7 @@
 ---
 title: Building a package that fits into an evolving ecosystem
 date: "2019-11-19"
+country: United States
 description: |
   This talk tells the tale of the package textrecipes; starting with the Github issue that sparked the idea for the package, go over the trials and challenges associated with building a package that heavily integrates with other packages all the way to the release on CRAN.
 slides: https://ecosystem-ocrug2019.netlify.app/

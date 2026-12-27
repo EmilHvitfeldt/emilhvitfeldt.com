@@ -1,6 +1,7 @@
 ---
 title: Slidecraft - the art of creating pretty presentations
 date: "2023-07-13"
+country: United States
 description: |
   Making beautiful slides with quarto and revealjs
 slides: https://emilhvitfeldt.github.io/talk-nyr-slidecraft/

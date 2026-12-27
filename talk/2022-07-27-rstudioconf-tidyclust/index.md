@@ -1,6 +1,7 @@
 ---
 title: tidyclust - expanding tidymodels to clustering
 date: "2022-07-27"
+country: United States
 description: |
   This talk marks the grand introduction of tidyclust, a new package that provides a tidy unified interface to clustering model within the tidymodels framework.
 slides: https://emilhvitfeldt.github.io/talk-rstudioconf2022-tidyclust/#/section

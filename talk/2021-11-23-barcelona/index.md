@@ -1,6 +1,8 @@
 ---
 title: Work Smarter, Not Harder RStudio
 date: "2021-11-23"
+country: Spain
+remote: true
 description: |
   This talk will take you around the myriad of customization and automation available to all RStudio users.
 slides: https://barcelona-rstudio-work-harder-2021.netlify.app/

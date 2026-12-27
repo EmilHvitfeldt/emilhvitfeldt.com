@@ -1,6 +1,8 @@
 ---
 title: One Metric to Fool Yourself - One Metric to Fool Yourself
 date: "2026-02-09"
+country: United States
+remote: true
 description: |
   Broad talk about why different performance metrics matter and how we choose
 slides: https://emilhvitfeldt.github.io/talk-UC-love-data-2026/

@@ -1,6 +1,8 @@
 ---
 title: Slidecraft with quarto
 date: "2023-11-27"
+country: United States
+remote: true
 description: |
   Making beautiful slides with quarto and revealjs
 slides: https://emilhvitfeldt.github.io/talk-slc-slidecraft/

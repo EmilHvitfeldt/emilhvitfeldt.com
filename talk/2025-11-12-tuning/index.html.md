@@ -1,6 +1,8 @@
 ---
 title: Hyperparameter Fine-Tuning in tidymodels
 date: "2025-11-12"
+country: United States
+remote: true
 description: |
   A view into the different kinds of hyperparameter tuning methods out there
 slides: https://emilhvitfeldt.github.io/talk-uow-tuning/

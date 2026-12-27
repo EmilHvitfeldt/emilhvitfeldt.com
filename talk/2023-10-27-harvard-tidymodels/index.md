@@ -1,6 +1,7 @@
 ---
 title: What's New in tidymodels
 date: "2023-10-26"
+country: United States
 description: |
   Overview of new and exciting things in tidymodels and slightly upcoming things. 
 slides: https://emilhvitfeldt.github.io/talk-harvard-tidymodels/

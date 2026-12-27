@@ -1,6 +1,7 @@
 ---
 title: Building R Packages
 date: "2019-03-28"
+country: United States
 description: |
   This seminar will go through the different use cases for a R package, dos and don’ts and best practices.
 slides: https://happyscientist-building-r-packages.netlify.app/

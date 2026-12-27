@@ -1,6 +1,7 @@
 ---
 title: Data visualization with ggplot2
 date: "2019-11-09"
+country: United States
 description: |
   Hastly put together slides for Data-viz prep for Hackathon.
 slides: https://ocrug-hackathon-dataviz.netlify.app/

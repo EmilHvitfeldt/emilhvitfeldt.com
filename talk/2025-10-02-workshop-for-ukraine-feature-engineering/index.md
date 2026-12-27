@@ -1,6 +1,8 @@
 ---
 title: Feature Engineering
 date: "2025-10-02"
+country: Ukraine
+remote: true
 description: |
   All about Feature Engineering, examples with Long Beach Animal Shelter.
 slides: https://emilhvitfeldt.github.io/talk-workshops-for-ukraine-feature-engineering/

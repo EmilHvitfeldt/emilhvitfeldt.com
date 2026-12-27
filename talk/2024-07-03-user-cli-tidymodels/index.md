@@ -1,6 +1,8 @@
 ---
 title: Making better error messages with cli
 date: "2024-07-03"
+country: United States
+remote: true
 description: |
   using cli to make better error messages, with examples from tidymodels
 slides: https://emilhvitfeldt.github.io/talk-user2024-cli-tidymodels/

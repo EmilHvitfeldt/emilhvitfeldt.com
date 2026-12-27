@@ -2,6 +2,7 @@ project:
   type: website
   resources:
     - "my-name.m4a"
+    - "assets/talks-map/countries-110m.json"
     - "project/watercolor-wash/full/**"
     - "post/slidecraft-layout/_*.qmd"
     - "post/slidecraft-layout/_*.html"

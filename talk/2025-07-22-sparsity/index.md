@@ -1,6 +1,8 @@
 ---
 title: Don't be dense, embracing sparsity in tidymodels
 date: "2025-07-22"
+country: United States
+remote: true
 description: |
   Showcasing better sparsity support in tidymodels
 slides: https://emilhvitfeldt.github.io/talk-slc-sparsity/

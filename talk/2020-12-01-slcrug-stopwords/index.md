@@ -1,6 +1,8 @@
 ---
 title: "Looking at stop words: why you shouldn't blindly trust model defaults"
 date: "2020-09-26"
+country: United States
+remote: true
 description: |
    This talk will focus on the importance of checking assumptions and defaults in the software you use.
 slides: https://slcrug-stopwords.netlify.app/

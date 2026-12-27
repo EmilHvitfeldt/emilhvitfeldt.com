@@ -1,6 +1,8 @@
 ---
 title: Machine learning with {tidymodels}
 date: "2022-06-20"
+country: United States
+remote: true
 description: |
   This workshop will provide a gentle introduction to machine learning with R using the modern suite of predictive modeling packages called tidymodels.
 slides: https://emilhvitfeldt.github.io/workshop-useR2022-tidymodels/

@@ -1,6 +1,7 @@
 ---
 title: tidypredict with recipes, turning workflow to SQL, spark, duckdb and beyond
 date: "2024-08-13"
+country: United States
 description: |
   Introduction of the orbital package. Showing how we can turn fitted workflows into SQL
 slides: https://emilhvitfeldt.github.io/talk-orbital-positconf/

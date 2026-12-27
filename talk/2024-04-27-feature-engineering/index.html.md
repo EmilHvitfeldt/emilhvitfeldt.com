@@ -1,6 +1,8 @@
 ---
 title: Feature Engineering
 date: "2024-04-27"
+country: United States
+remote: true
 description: |
   All about Feature Engineering, examples with Long Beach Animal Shelter
 slides: https://emilhvitfeldt.github.io/talk-socalrug-hackathon-feature-engineering/
