@@ -54,14 +54,16 @@
 
     .package-image {
       flex-shrink: 0;
+      display: block;
       width: var(--hex-size);
+      height: calc(var(--hex-size) / 0.866);
       transition: $transition-hover;
 
       img {
         width: 100%;
-        height: auto;
+        height: 100%;
         display: block;
-        aspect-ratio: cos(30deg);
+        object-fit: contain;
       }
 
       &:hover {
